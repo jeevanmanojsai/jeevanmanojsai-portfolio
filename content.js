@@ -61,8 +61,8 @@ window.portfolioContent = {
                 "Optimized MongoDB queries and improved form performance by 30 percent"
             ],
             stack: "React.js, Node.js, Express.js, MongoDB, JWT",
-            link: "https://github.com/jeevanmanojsai",
-            linkLabel: "View GitHub Profile"
+            link: "https://github.com/jeevanmanojsai/college-canteen-management-system",
+            linkLabel: "View Project Repository"
         },
         {
             tag: "Java Project",
@@ -75,7 +75,7 @@ window.portfolioContent = {
                 "Used JDBC for reliable database connectivity"
             ],
             stack: "Java, JDBC, MySQL",
-            link: "https://github.com/jeevanmanojsai/Java-Project-sem-4-Quiz-Management-System",
+            link: "https://github.com/jeevanmanojsai/Quiz-Mangement-System-Java",
             linkLabel: "View Project Repository"
         },
         {
@@ -89,8 +89,8 @@ window.portfolioContent = {
                 "Prepared for deployment and public sharing"
             ],
             stack: "HTML, CSS, JavaScript",
-            link: "https://github.com/jeevanmanojsai",
-            linkLabel: "View GitHub Profile"
+            link: "https://github.com/jeevanmanojsai/jeevanmanojsai-portfolio",
+            linkLabel: "View Project Repository"
         }
     ],
     skills: [
