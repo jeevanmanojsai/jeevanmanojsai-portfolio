@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Bara Jeevan Manoj Sai is a software developer focused on full stack web development using MERN, Java, React, Node.js, REST APIs, and databases.">
+    <meta name="keywords"
+        content="Bara Jeevan Manoj Sai, Jeevan Manoj Sai Bara, software developer, full stack developer, portfolio, MERN developer, Java developer, frontend developer, Andhra Pradesh">
+    <meta name="author" content="Bara Jeevan Manoj Sai">
+    <meta name="theme-color" content="#1d2433">
+    <meta property="og:title" content="Bara Jeevan Manoj Sai | Software Developer Portfolio">
+    <meta property="og:description"
+        content="Portfolio of Bara Jeevan Manoj Sai featuring resume-based projects, skills, education, and contact details.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bara Jeevan Manoj Sai Portfolio">
+    <meta property="og:url" content="https://jeevanmanojsai.github.io/jeevanmanojsai-portfolio/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bara Jeevan Manoj Sai | Software Developer Portfolio">
+    <meta name="twitter:description"
+        content="Software developer portfolio featuring projects, skills, resume, and contact details.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80">
+    <title>Bara Jeevan Manoj Sai | Software Developer Portfolio</title>
+    <link rel="canonical" href="https://jeevanmanojsai.github.io/jeevanmanojsai-portfolio/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="shortcut icon" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json" id="person-schema">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Bara Jeevan Manoj Sai",
+            "jobTitle": "Software Developer",
+            "email": "mailto:jeevanmanojsai14@gmail.com",
+            "telephone": "+91 9110739050",
+            "url": "https://github.com/jeevanmanojsai",
+            "sameAs": [
+                "https://github.com/jeevanmanojsai",
+                "https://linkedin.com/in/jeevan-manoj-sai-2a6224338"
+            ],
+            "alumniOf": {
+                "@type": "CollegeOrUniversity",
+                "name": "Aditya University"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Surampalem",
+                "addressRegion": "Andhra Pradesh",
+                "addressCountry": "India"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="container nav" aria-label="Primary navigation">
+            <a href="#home" class="brand">BJMS</a>
+            <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section id="home" class="hero section">
+            <div class="container hero-layout">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow" id="hero-eyebrow"></p>
+                    <h1 id="hero-title"></h1>
+                    <p class="lead" id="hero-lead"></p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projects">See My Work</a>
+                        <a class="btn btn-secondary" href="#contact">Contact Me</a>
+                        <a class="btn btn-secondary" id="resume-view-link" href="resume.pdf" target="_blank"
+                            rel="noopener noreferrer">View Resume</a>
+                        <a class="btn btn-secondary" id="resume-download-link" href="resume.pdf" download>Download Resume</a>
+                    </div>
+                    <ul class="hero-points" id="hero-points"></ul>
+                </div>
+
+                <aside class="hero-panel reveal">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        Open to internships
+                    </div>
+                    <div class="hero-card profile-card">
+                        <p class="card-label">PROFILE</p>
+                        <h2 id="profile-title"></h2>
+                        <p id="profile-summary"></p>
+                    </div>
+                    <div class="metrics-grid" id="metrics-grid"></div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">ABOUT ME</p>
+                    <h2 id="about-heading"></h2>
+                </div>
+                <div class="about-layout">
+                    <article class="story-card reveal">
+                        <p id="about-paragraph-one"></p>
+                        <p id="about-paragraph-two"></p>
+                    </article>
+                    <div class="focus-list reveal" id="focus-list"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section section-tinted">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">FEATURED PROJECTS</p>
+                    <h2>Projects from my resume and hands-on development work.</h2>
+                </div>
+                <div class="projects-grid" id="projects-grid"></div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">CORE SKILLS</p>
+                    <h2>Technical skills taken directly from my resume and organized for recruiters.</h2>
+                </div>
+                <div class="skills-grid" id="skills-grid"></div>
+            </div>
+        </section>
+
+        <section id="journey" class="section section-dark">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">JOURNEY</p>
+                    <h2>Education, certifications, leadership, and academic foundation.</h2>
+                </div>
+                <div class="timeline" id="journey-grid"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container contact-layout">
+                <div class="contact-copy reveal">
+                    <p class="eyebrow">CONTACT</p>
+                    <h2 id="contact-heading"></h2>
+                    <p id="contact-description"></p>
+                    <ul class="contact-list">
+                        <li><i class="fa-regular fa-envelope"></i> jeevanmanojsai14@gmail.com</li>
+                        <li><i class="fa-solid fa-phone"></i> +91 9110739050</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Surampalem, Andhra Pradesh, India</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/jeevan-manoj-sai-2a6224338" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://github.com/jeevanmanojsai" target="_blank"
+                            rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+
+                <form class="contact-card reveal" id="contact-form">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="yourmail@example.com" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your opportunity"
+                        required></textarea>
+
+                    <p class="form-status" id="form-status" aria-live="polite"></p>
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <p>&copy; <span id="year"></span> Bara Jeevan Manoj Sai</p>
+            <a href="#home">Back to top</a>
+        </div>
+    </footer>
+
+    <button id="to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="content.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
