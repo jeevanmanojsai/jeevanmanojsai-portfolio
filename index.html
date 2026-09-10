@@ -5,26 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Bara Jeevan Manoj Sai is a software developer focused on full stack web development using MERN, Java, React, Node.js, REST APIs, and databases.">
+        content="Portfolio of Jeevan Manoj Sai, a software developer focused on Java, Spring Boot, MERN, Machine Learning and practical full-stack applications.">
     <meta name="keywords"
         content="Bara Jeevan Manoj Sai, Jeevan Manoj Sai Bara, software developer, full stack developer, portfolio, MERN developer, Java developer, frontend developer, Andhra Pradesh">
     <meta name="author" content="Bara Jeevan Manoj Sai">
     <meta name="google-site-verification" content="nvCu8xlttY59DpT_VourKPw7lAo9gJx1C67uhrwsbYw">
     <meta name="theme-color" content="#1d2433">
-    <meta property="og:title" content="Bara Jeevan Manoj Sai | Software Developer Portfolio">
+    <meta property="og:title" content="Jeevan Manoj Sai | Software Developer">
     <meta property="og:description"
-        content="Portfolio of Bara Jeevan Manoj Sai featuring resume-based projects, skills, education, and contact details.">
+        content="Portfolio of Jeevan Manoj Sai featuring Java, Spring Boot, MERN, Machine Learning, internships, and practical software projects.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Bara Jeevan Manoj Sai Portfolio">
     <meta property="og:url" content="https://jeevanmanojsai.github.io/jeevanmanojsai-portfolio/">
     <meta property="og:image" content="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80">
     <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Bara Jeevan Manoj Sai | Software Developer Portfolio">
+    <meta name="twitter:title" content="Jeevan Manoj Sai | Software Developer">
     <meta name="twitter:description"
-        content="Software developer portfolio featuring projects, skills, resume, and contact details.">
+        content="Software developer portfolio featuring Java, Spring Boot, MERN, Machine Learning, internships, and practical software projects.">
     <meta name="twitter:image" content="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80">
-    <title>Bara Jeevan Manoj Sai | Software Developer Portfolio</title>
+    <title>Jeevan Manoj Sai | Software Developer</title>
     <link rel="canonical" href="https://jeevanmanojsai.github.io/jeevanmanojsai-portfolio/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="shortcut icon" href="favicon.svg">
@@ -39,7 +39,7 @@
         {
             "@context": "https://schema.org",
             "@type": "Person",
-            "name": "Bara Jeevan Manoj Sai",
+            "name": "Jeevan Manoj Sai",
             "jobTitle": "Software Developer",
             "email": "mailto:jeevanmanojsai14@gmail.com",
             "telephone": "+91 9110739050",
@@ -73,10 +73,13 @@
             </button>
             <ul id="nav-links" class="nav-links">
                 <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#journey">Journey</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a class="nav-resume-link" href="jeevanmanojsai_resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
             </ul>
         </nav>
     </header>
@@ -102,7 +105,7 @@
 
     <!-- 🔥 PROFILE IMAGE (TOP) -->
     <div class="profile-image">
-        <img src="profile.png" alt="Bara Jeevan Manoj Sai">
+        <img src="profile.png" alt="Jeevan Manoj Sai">
     </div>
 
     <div class="status-pill">
@@ -138,13 +141,31 @@
             </div>
         </section>
 
+        <section id="experience" class="section section-dark">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">EXPERIENCE</p>
+                    <h2>Experience that moved beyond the classroom.</h2>
+                    <p>Hands-on work across enterprise software and full-stack product development.</p>
+                </div>
+                <div class="experience-timeline" id="experience-grid"></div>
+            </div>
+        </section>
+
         <section id="projects" class="section section-tinted">
             <div class="container">
                 <div class="section-heading reveal">
-                    <p class="eyebrow">FEATURED PROJECTS</p>
-                    <h2>Projects from my resume and hands-on development work.</h2>
+                    <p class="eyebrow">FEATURED WORK</p>
+                    <h2>Projects that demonstrate real-world engineering.</h2>
+                    <p>From enterprise workflow systems and internship projects to AI-powered developer tools and machine learning applications.</p>
                 </div>
-                <div class="projects-grid" id="projects-grid"></div>
+                <div class="project-filters" id="project-filters" role="group" aria-label="Filter projects"></div>
+                <div class="projects-grid" id="featured-projects-grid"></div>
+                <div class="more-projects-heading">
+                    <p class="eyebrow">MORE PROJECTS</p>
+                    <h2>Additional hands-on work.</h2>
+                </div>
+                <div class="projects-grid more-projects-grid" id="more-projects-grid"></div>
             </div>
         </section>
 
@@ -158,6 +179,27 @@
             </div>
         </section>
 
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">EDUCATION</p>
+                    <h2>Academic foundations for practical engineering.</h2>
+                </div>
+                <div class="education-grid">
+                    <article class="education-card reveal">
+                        <p class="eyebrow">2024 - PRESENT</p>
+                        <h3>B.Tech in Computer Science and Engineering</h3>
+                        <p>Aditya University, Andhra Pradesh.</p>
+                    </article>
+                    <article class="education-card reveal">
+                        <p class="eyebrow">CLASS XII</p>
+                        <h3>Narayana Junior College</h3>
+                        <p>91.1 percent · MPC, TS BIE.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section id="journey" class="section section-dark">
             <div class="container">
                 <div class="section-heading reveal">
@@ -165,6 +207,16 @@
                     <h2>Education, certifications, leadership, and academic foundation.</h2>
                 </div>
                 <div class="timeline" id="journey-grid"></div>
+            </div>
+        </section>
+
+        <section id="resume" class="section resume-section">
+            <div class="container resume-banner reveal">
+                <div>
+                    <p class="eyebrow">RESUME</p>
+                    <h2>Ready to discuss what I can build next.</h2>
+                </div>
+                <a class="btn btn-primary" id="resume-section-link" href="jeevanmanojsai_resume.pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
             </div>
         </section>
 
@@ -194,6 +246,9 @@
                     <label for="email">Email</label>
                     <input id="email" name="email" type="email" placeholder="yourmail@example.com" required>
 
+                    <label for="subject">Subject</label>
+                    <input id="subject" name="subject" type="text" placeholder="How can I help?" required>
+
                     <label for="message">Message</label>
                     <textarea id="message" name="message" rows="5" placeholder="Tell me about your opportunity"
                         required></textarea>
@@ -207,7 +262,7 @@
 
     <footer class="site-footer">
         <div class="container footer-row">
-            <p>&copy; <span id="year"></span> Bara Jeevan Manoj Sai</p>
+            <p>&copy; <span id="year"></span> Jeevan Manoj Sai</p>
             <a href="#home">Back to top</a>
         </div>
     </footer>
@@ -215,6 +270,17 @@
     <button id="to-top" aria-label="Back to top">
         <i class="fa-solid fa-arrow-up"></i>
     </button>
+
+    <div class="command-palette" id="command-palette" hidden>
+        <div class="command-dialog" role="dialog" aria-modal="true" aria-labelledby="command-title">
+            <div class="command-header">
+                <h2 id="command-title">Command palette</h2>
+                <button class="command-close" type="button" aria-label="Close command palette">Esc</button>
+            </div>
+            <input id="command-search" type="search" placeholder="Search navigation..." aria-label="Search commands">
+            <div class="command-list" id="command-list"></div>
+        </div>
+    </div>
 
     <script src="content.js"></script>
     <script src="script.js"></script>

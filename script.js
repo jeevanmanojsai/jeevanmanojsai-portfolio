@@ -10,12 +10,79 @@ document.addEventListener("DOMContentLoaded", () => {
     const formStatus = document.getElementById("form-status");
     const resumeViewLink = document.getElementById("resume-view-link");
     const resumeDownloadLink = document.getElementById("resume-download-link");
+    const resumeSectionLink = document.getElementById("resume-section-link");
+    const commandPalette = document.getElementById("command-palette");
+    const commandSearch = document.getElementById("command-search");
+    const commandList = document.getElementById("command-list");
+    const commandClose = document.querySelector(".command-close");
     const setText = (id, value) => {
         const element = document.getElementById(id);
         if (element) {
             element.textContent = value;
         }
     };
+
+    const commands = [
+        ["Go to About", "#about"],
+        ["Go to Experience", "#experience"],
+        ["Go to Projects", "#projects"],
+        ["Go to Skills", "#skills"],
+        ["Go to Education", "#education"],
+        ["Go to Journey", "#journey"],
+        ["Go to Contact", "#contact"],
+        ["View Resume", "jeevanmanojsai_resume.pdf"],
+        ["Open GitHub", "https://github.com/jeevanmanojsai"],
+        ["Open LinkedIn", "https://linkedin.com/in/jeevan-manoj-sai-2a6224338"]
+    ];
+
+    const renderCommands = (query = "") => {
+        if (!commandList) return;
+        const normalizedQuery = query.trim().toLowerCase();
+        commandList.innerHTML = commands
+            .filter(([label]) => label.toLowerCase().includes(normalizedQuery))
+            .map(([label, target]) => `<button type="button" class="command-item" data-target="${target}"><span>${label}</span><kbd>Enter</kbd></button>`)
+            .join("");
+    };
+
+    const closeCommandPalette = () => {
+        if (!commandPalette) return;
+        commandPalette.hidden = true;
+        document.body.classList.remove("palette-open");
+    };
+
+    const openCommandPalette = () => {
+        if (!commandPalette) return;
+        commandPalette.hidden = false;
+        document.body.classList.add("palette-open");
+        renderCommands();
+        commandSearch?.focus();
+    };
+
+    if (commandPalette && commandList) {
+        renderCommands();
+        commandSearch?.addEventListener("input", () => renderCommands(commandSearch.value));
+        commandClose?.addEventListener("click", closeCommandPalette);
+        commandPalette.addEventListener("click", (event) => {
+            if (event.target === commandPalette) closeCommandPalette();
+            const button = event.target instanceof Element ? event.target.closest(".command-item") : null;
+            if (!button) return;
+            const target = button.getAttribute("data-target");
+            closeCommandPalette();
+            if (!target) return;
+            if (target.startsWith("#")) {
+                document.querySelector(target)?.scrollIntoView({ behavior: "smooth" });
+            } else {
+                window.open(target, "_blank", "noopener,noreferrer");
+            }
+        });
+        document.addEventListener("keydown", (event) => {
+            if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+                event.preventDefault();
+                openCommandPalette();
+            }
+            if (event.key === "Escape") closeCommandPalette();
+        });
+    }
 
     const renderList = (targetId, items, renderItem) => {
         const target = document.getElementById(targetId);
@@ -51,6 +118,9 @@ document.addEventListener("DOMContentLoaded", () => {
             resumeDownloadLink.href = content.resume.path;
             resumeDownloadLink.textContent = content.resume.downloadLabel || "Download Resume";
         }
+        if (resumeSectionLink && content.resume?.path) {
+            resumeSectionLink.href = content.resume.path;
+        }
 
         renderList("hero-points", content.hero.points, (item) =>
             `<li><span>${item.value}</span>${item.label}</li>`
@@ -64,10 +134,14 @@ document.addEventListener("DOMContentLoaded", () => {
             `<article><h3>${item.title}</h3><p>${item.description}</p></article>`
         );
 
-        renderList("projects-grid", content.projects, (project) =>
-            `<article class="project-card reveal">
+        const renderProject = (project, index) =>
+            `<article class="project-card${project.title === "TraceVix" ? " project-card-primary" : ""} reveal" data-categories="${project.categories.join("|")}">
+                ${project.featured && project.image ? `<div class="project-visual">
+                    <img src="${project.image}" alt="${project.imageAlt}" loading="${project.title === "TraceVix" ? "eager" : "lazy"}" decoding="async">
+                    <span class="visual-label">INTERFACE PREVIEW</span>
+                </div>` : ""}
                 <div class="project-top">
-                    <span class="project-tag">${project.tag}</span>
+                    <span class="project-tag">${String(index + 1).padStart(2, "0")} · ${project.tag}</span>
                     <i class="${project.icon}"></i>
                 </div>
                 <h3>${project.title}</h3>
@@ -75,10 +149,75 @@ document.addEventListener("DOMContentLoaded", () => {
                 <ul class="project-list">
                     ${project.bullets.map((bullet) => `<li>${bullet}</li>`).join("")}
                 </ul>
-                <p class="stack">${project.stack}</p>
-                <a href="${project.link}" target="_blank" rel="noopener noreferrer">${project.linkLabel || "Open GitHub"}</a>
+                <div class="stack" aria-label="Technology stack">
+                    ${project.stack.map((technology) => `<span>${technology}</span>`).join("")}
+                </div>
+                <div class="project-links">
+                    ${project.links.map((link) => `<a href="${link.url}" target="_blank" rel="noopener noreferrer">${link.label}</a>`).join("")}
+                </div>
+                <button class="project-detail-btn" type="button">View project details</button>
+            </article>`;
+
+        const featuredOrder = [
+            "TraceVix",
+            "Government Subsidy Disbursement Tracking System",
+            "HostelFix — Smart College Hostel Management & Maintenance System",
+            "Smart Agriculture Prediction System",
+            "Patient Condition Classification & Drug Review NLP"
+        ];
+        const featuredProjects = content.projects
+            .filter((project) => project.featured)
+            .sort((left, right) => featuredOrder.indexOf(left.title) - featuredOrder.indexOf(right.title));
+        const moreProjects = content.projects.filter((project) => !project.featured);
+        renderList("featured-projects-grid", featuredProjects, renderProject);
+        renderList("more-projects-grid", moreProjects, (project, index) => renderProject(project, featuredProjects.length + index));
+
+        renderList("experience-grid", content.experience, (item, index) =>
+            `<article class="experience-item reveal">
+                <div class="experience-node">${String(index + 1).padStart(2, "0")}</div>
+                <div class="experience-card">
+                    <p class="experience-badge">${item.badge}</p>
+                    <p class="experience-organization">${item.organization} · ${item.role}</p>
+                    <h3>${item.title}</h3>
+                    <p>${item.description}</p>
+                    <ul class="project-list">${item.bullets.map((bullet) => `<li>${bullet}</li>`).join("")}</ul>
+                    <div class="stack">${item.stack.map((technology) => `<span>${technology}</span>`).join("")}</div>
+                    <a href="${item.link}" target="_blank" rel="noopener noreferrer">View Source Code</a>
+                </div>
             </article>`
         );
+
+        const filterOptions = ["ALL", "FULL STACK", "JAVA", "AI / ML", "DEVELOPER TOOLS"];
+        renderList("project-filters", filterOptions, (filter, index) =>
+            `<button class="filter-btn${index === 0 ? " active" : ""}" type="button" data-filter="${filter}">${filter}</button>`
+        );
+
+        document.querySelectorAll(".filter-btn").forEach((button) => {
+            button.addEventListener("click", () => {
+                document.querySelectorAll(".filter-btn").forEach((item) => item.classList.remove("active"));
+                button.classList.add("active");
+                const filter = button.dataset.filter;
+                document.querySelectorAll("#featured-projects-grid .project-card, #more-projects-grid .project-card").forEach((card) => {
+                    const categories = (card.dataset.categories?.split("|") || []).map((category) => category.toUpperCase());
+                    card.hidden = filter !== "ALL" && !categories.includes(filter);
+                });
+            });
+
+            document.querySelectorAll(".project-detail-btn").forEach((button) => {
+                button.addEventListener("click", () => {
+                    const card = button.closest(".project-card");
+                    if (!card) return;
+                    const isOpen = card.classList.toggle("details-open");
+                    button.textContent = isOpen ? "Hide project details" : "View project details";
+                    if (isOpen && !card.querySelector(".project-detail")) {
+                        const detail = document.createElement("p");
+                        detail.className = "project-detail";
+                        detail.textContent = "Overview, key features, technology stack, and source links are listed above for a concise recruiter-first view.";
+                        card.appendChild(detail);
+                    }
+                });
+            });
+        });
 
         renderList("skills-grid", content.skills, (skill) =>
             `<article class="skill-card reveal"><h3>${skill.title}</h3><p>${skill.description}</p></article>`
@@ -97,7 +236,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const schema = {
                 "@context": "https://schema.org",
                 "@type": "Person",
-                name: "Bara Jeevan Manoj Sai",
+                name: "Jeevan Manoj Sai",
                 jobTitle: "Software Developer",
                 email: "mailto:jeevanmanojsai14@gmail.com",
                 telephone: "+91 9110739050",

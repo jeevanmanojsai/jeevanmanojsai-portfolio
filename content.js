@@ -3,8 +3,8 @@ window.portfolioContent = {
         url: "https://jeevanmanojsai.github.io/jeevanmanojsai-portfolio/"
     },
     seo: {
-        title: "Bara Jeevan Manoj Sai | Software Developer Portfolio",
-        description: "Portfolio of Bara Jeevan Manoj Sai, a software developer focused on full stack web development using MERN, Java, Node.js, React, REST APIs, and database systems."
+        title: "Jeevan Manoj Sai | Software Developer",
+        description: "Portfolio of Jeevan Manoj Sai, a software developer focused on Java, Spring Boot, MERN, Machine Learning and practical full-stack applications."
     },
     resume: {
         path: "jeevanmanojsai_resume.pdf",
@@ -12,20 +12,20 @@ window.portfolioContent = {
         downloadLabel: "Download Resume"
     },
     hero: {
-        eyebrow: "SOFTWARE DEVELOPER | FULL STACK WEB DEVELOPMENT",
-        title: "Software developer portfolio built from real work, resume-backed details, and room to grow.",
-        lead: "I am Bara Jeevan Manoj Sai, a Computer Science undergraduate with hands-on experience in full stack web development using the MERN stack, Java, Node.js, React.js, and database systems. I am currently seeking a software developer internship where I can contribute to scalable and efficient web applications.",
+        eyebrow: "OPEN FOR OPPORTUNITIES",
+        title: "Building reliable software, scalable full-stack systems, and intelligent applications.",
+        lead: "Computer Science undergraduate and software developer focused on Java, Spring Boot, MERN, machine learning, APIs, databases, and practical system design.",
         points: [
             { value: "MERN + Java", label: "hands-on project experience" },
             { value: "Surampalem", label: "Andhra Pradesh, India" }
         ]
     },
     profile: {
-        title: "Focused on practical software, clean execution, and continuous growth.",
+        title: "Jeevan Manoj Sai · Software Developer",
         summary: "My background combines academic discipline, hands-on web development, and strong fundamentals in data structures, object-oriented programming, REST APIs, DBMS, and responsive frontend engineering."
     },
     metrics: [
-        { value: "2", label: "major resume projects" },
+        { value: "5", label: "featured projects" },
         { value: "2024 - Present", label: "B.Tech in CSE" },
         { value: "91.1%", label: "Class XII percentage" },
         { value: "3", label: "languages spoken" }
@@ -49,48 +49,206 @@ window.portfolioContent = {
             }
         ]
     },
+    experience: [
+        {
+            badge: "INFOSYS SPRINGBOARD · VIRTUAL INTERNSHIP",
+            organization: "Infosys Springboard",
+            role: "Virtual Internship Project",
+            title: "Government Subsidy Disbursement Tracking System",
+            description: "Developed an enterprise-style full-stack platform that digitizes subsidy applications, verification, approval, and disbursement tracking.",
+            bullets: [
+                "Built role-based workflows for beneficiaries, officers, and administrators",
+                "Implemented JWT authentication and role-based authorization using Spring Security",
+                "Integrated React frontend with Spring Boot REST APIs and MySQL"
+            ],
+            stack: ["Java", "Spring Boot", "Spring Security", "JWT", "React", "MySQL", "REST APIs"],
+            link: "https://github.com/jeevanmanojsai/government-subsidy-disbursement-tracking-system"
+        },
+        {
+            badge: "SUMMER INTERNSHIP · OFFLINE",
+            organization: "Offline Summer Internship",
+            role: "Internship Project",
+            title: "HostelFix — Smart College Hostel Management & Maintenance System",
+            description: "Developed a full-stack hostel management platform for students, room allocation, maintenance complaints, permissions, and hostel operations.",
+            bullets: [
+                "Built role-based workflows for students, wardens, maintenance staff, and administrators",
+                "Added dynamic room and bed allocation with double-booking protection",
+                "Created complaint ticketing, occupancy metrics, announcements, and CSV reporting"
+            ],
+            stack: ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "JWT"],
+            link: "https://github.com/jeevanmanojsai/HostelFix-project"
+        }
+    ],
     projects: [
         {
+            tag: "Infosys Springboard",
+            categories: ["Full Stack", "Java"],
+            featured: true,
+            image: "assets/projects/subsidy.svg",
+            imageAlt: "Government subsidy enterprise workflow interface showing application verification approval disbursement and audit tracking.",
+            icon: "fa-solid fa-building-columns",
+            title: "Government Subsidy Disbursement Tracking System",
+            description: "Enterprise-style platform for digitizing subsidy applications, verification, approval, and disbursement tracking.",
+            bullets: [
+                "Role-based dashboards for beneficiaries, officers, and admins",
+                "JWT authentication with Spring Security and REST APIs",
+                "Application status, approval, disbursement, and audit tracking"
+            ],
+            stack: ["Java", "Spring Boot", "React", "MySQL", "Spring Security", "JWT"],
+            links: [
+                {
+                    label: "View Source Code",
+                    url: "https://github.com/jeevanmanojsai/government-subsidy-disbursement-tracking-system"
+                }
+            ]
+        },
+        {
+            tag: "Hackathon Project",
+            categories: ["AI / ML", "Developer Tools"],
+            featured: true,
+            image: "assets/projects/tracevix.svg",
+            imageAlt: "TraceVix developer tool interface showing a codebase file tree dependency graph and impact analysis panel.",
+            icon: "fa-solid fa-diagram-project",
+            title: "TraceVix",
+            description: "AI-powered developer tool for understanding codebases, tracing dependencies, and assessing change impact.",
+            bullets: [
+                "Codebase understanding and dependency analysis",
+                "Impact analysis for safer implementation planning",
+                "AI-assisted exploration for developer productivity"
+            ],
+            stack: ["AI", "Codebase Analysis", "Dependency Analysis", "Impact Analysis"],
+            links: [
+                {
+                    label: "Live Demo",
+                    url: "https://tracevix-ai-powered-codebase-unde.vercel.app/"
+                }
+            ]
+        },
+        {
+            tag: "Summer Internship",
+            categories: ["Full Stack"],
+            featured: true,
+            image: "assets/projects/hostelfix.svg",
+            imageAlt: "HostelFix management dashboard showing occupancy room and bed allocation and maintenance tickets.",
+            icon: "fa-solid fa-hotel",
+            title: "HostelFix — Smart College Hostel Management & Maintenance System",
+            description: "Full-stack hostel operations platform for student management, room allocation, maintenance complaints, announcements, and reporting.",
+            bullets: [
+                "Role-based workflows for students, wardens, technicians, and administrators",
+                "Dynamic room and bed allocation with double-booking protection",
+                "End-to-end complaint ticketing, occupancy dashboards, and CSV reporting"
+            ],
+            stack: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "JWT"],
+            links: [
+                {
+                    label: "View Source Code",
+                    url: "https://github.com/jeevanmanojsai/HostelFix-project"
+                }
+            ]
+        },
+        {
+            tag: "Machine Learning",
+            categories: ["AI / ML"],
+            featured: true,
+            image: "assets/projects/agriculture.svg",
+            imageAlt: "Smart agriculture machine learning interface showing agricultural inputs feature analysis and crop recommendation.",
+            icon: "fa-solid fa-seedling",
+            title: "Smart Agriculture Prediction System",
+            description: "Machine learning system that analyzes agricultural parameters to recommend suitable crops and support smarter farming decisions.",
+            bullets: [
+                "Agricultural parameter preprocessing and feature analysis",
+                "Model-based crop recommendation",
+                "Data-driven support for agricultural decision-making"
+            ],
+            stack: ["Python", "Jupyter Notebook", "Machine Learning"],
+            links: [
+                {
+                    label: "View Source Code",
+                    url: "https://github.com/jeevanmanojsai/Smart-Agriculture-Prediction-System-ML"
+                }
+            ]
+        },
+        {
+            tag: "AI / NLP / Healthcare",
+            categories: ["AI / ML"],
+            featured: true,
+            image: "assets/projects/patient-nlp.svg",
+            imageAlt: "Patient drug review NLP interface showing text processing TF-IDF classification sentiment and insights.",
+            icon: "fa-solid fa-notes-medical",
+            title: "Patient Condition Classification & Drug Review NLP",
+            description: "NLP and machine-learning system that analyzes patient drug reviews to classify conditions, detect sentiment, and extract healthcare insights.",
+            bullets: [
+                "Patient condition classification and sentiment analysis",
+                "Rating prediction, side-effect detection, and recommendations",
+                "TF-IDF text representation with explainable ML workflows"
+            ],
+            stack: ["Python", "NLP", "Scikit-learn", "NLTK", "TF-IDF"],
+            links: [
+                {
+                    label: "View Source Code",
+                    url: "https://github.com/jeevanmanojsai/-classification-of-patient-condition-using-drug-review-NLP"
+                }
+            ]
+        },
+        {
             tag: "MERN Stack",
+            categories: ["Full Stack"],
+            featured: false,
             icon: "fa-solid fa-bowl-food",
             title: "College Canteen Management System",
-            description: "Developed a full stack web application for online food ordering and canteen management, designed to support more than 100 users.",
+            description: "Full stack web application for online food ordering and canteen management, designed to support more than 100 users.",
             bullets: [
-                "Implemented JWT-based authentication and role-based authorization",
-                "Built REST APIs for menu, cart, and order processing",
-                "Optimized MongoDB queries and improved form performance by 30 percent"
+                "JWT-based authentication and role-based authorization",
+                "REST APIs for menu, cart, and order processing",
+                "MongoDB query and form performance improvements"
             ],
-            stack: "React.js, Node.js, Express.js, MongoDB, JWT",
-            link: "https://github.com/jeevanmanojsai/college-canteen-management-system",
-            linkLabel: "View Project Repository"
+            stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+            links: [
+                {
+                    label: "View Source Code",
+                    url: "https://github.com/jeevanmanojsai/college-canteen-management-system"
+                }
+            ]
         },
         {
             tag: "Java Project",
+            categories: ["Java"],
+            featured: false,
             icon: "fa-solid fa-clipboard-check",
             title: "Online Quiz Management System",
-            description: "Built a desktop application using Java and MySQL for quiz administration and student access workflows.",
+            description: "Desktop application using Java and MySQL for quiz administration and student access workflows.",
             bullets: [
-                "Implemented admin and student login system",
-                "Added timer-based quiz flow and random question generation",
-                "Used JDBC for reliable database connectivity"
+                "Admin and student login system",
+                "Timer-based quiz flow and random question generation",
+                "JDBC database connectivity"
             ],
-            stack: "Java, JDBC, MySQL",
-            link: "https://github.com/jeevanmanojsai/Quiz-Mangement-System-Java",
-            linkLabel: "View Project Repository"
+            stack: ["Java", "JDBC", "MySQL"],
+            links: [
+                {
+                    label: "View Source Code",
+                    url: "https://github.com/jeevanmanojsai/Quiz-Mangement-System-Java"
+                }
+            ]
         },
         {
             tag: "Portfolio",
+            categories: ["Full Stack"],
+            featured: false,
             icon: "fa-solid fa-globe",
             title: "Editable Personal Portfolio Website",
-            description: "This portfolio is designed to stay easy to maintain after deployment, so future updates can be made from one content file instead of editing many sections manually.",
+            description: "Maintainable portfolio website designed so future updates can be made from one content file.",
             bullets: [
-                "Resume details are mapped into clean website sections",
-                "Content can be updated from one JavaScript file",
+                "Resume details mapped into clean website sections",
+                "Centralized content updates through JavaScript",
                 "Prepared for deployment and public sharing"
             ],
-            stack: "HTML, CSS, JavaScript",
-            link: "https://github.com/jeevanmanojsai/jeevanmanojsai-portfolio",
-            linkLabel: "View Project Repository"
+            stack: ["HTML", "CSS", "JavaScript"],
+            links: [
+                {
+                    label: "View Source Code",
+                    url: "https://github.com/jeevanmanojsai/jeevanmanojsai-portfolio"
+                }
+            ]
         }
     ],
     skills: [
@@ -142,8 +300,8 @@ window.portfolioContent = {
         }
     ],
     contact: {
-        heading: "Open to internship opportunities, collaborations, and serious project work.",
-        description: "You can reach me for software development internships, student projects, or web application work. Messages from this form are configured to be sent to my email after deployment, and the site is still easy to update whenever needed.",
+        heading: "Have a problem worth solving?",
+        description: "Reach out for software engineering internships, project collaborations, freelance opportunities, or serious product work.",
         formEndpoint: "https://formsubmit.co/ajax/jeevanmanojsai14@gmail.com",
         subject: "New portfolio message from website"
     }
