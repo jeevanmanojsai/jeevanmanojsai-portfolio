@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ["Go to Education", "#education"],
         ["Go to Journey", "#journey"],
         ["Go to Contact", "#contact"],
-        ["View Resume", "jeevanmanojsai_resume.pdf?v=20261208"],
+        ["View Resume", "resume.html?v=resume-20261208-2"],
         ["Open GitHub", "https://github.com/jeevanmanojsai"],
         ["Open LinkedIn", "https://linkedin.com/in/jeevan-manoj-sai-2a6224338"]
     ];
@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
         setText("contact-description", content.contact.description);
 
         if (resumeViewLink && content.resume?.path) {
-            resumeViewLink.href = content.resume.path;
+            resumeViewLink.href = content.resume.viewPath || content.resume.path;
             resumeViewLink.textContent = content.resume.viewLabel || "View Resume";
         }
 
@@ -119,7 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
             resumeDownloadLink.textContent = content.resume.downloadLabel || "Download Resume";
         }
         if (resumeSectionLink && content.resume?.path) {
-            resumeSectionLink.href = content.resume.path;
+            resumeSectionLink.href = content.resume.viewPath || content.resume.path;
         }
 
         renderList("hero-points", content.hero.points, (item) =>
