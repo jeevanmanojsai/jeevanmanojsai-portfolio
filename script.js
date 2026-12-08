@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ["Go to Education", "#education"],
         ["Go to Journey", "#journey"],
         ["Go to Contact", "#contact"],
-        ["View Resume", "jeevanmanojsai_resume.pdf"],
+        ["View Resume", "jeevanmanojsai_resume.pdf?v=20261208"],
         ["Open GitHub", "https://github.com/jeevanmanojsai"],
         ["Open LinkedIn", "https://linkedin.com/in/jeevan-manoj-sai-2a6224338"]
     ];

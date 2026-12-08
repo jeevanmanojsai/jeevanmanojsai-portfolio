@@ -7,7 +7,7 @@ window.portfolioContent = {
         description: "Portfolio of Jeevan Manoj Sai, a software developer focused on Java, Spring Boot, MERN, Machine Learning and practical full-stack applications."
     },
     resume: {
-        path: "jeevanmanojsai_resume.pdf",
+        path: "jeevanmanojsai_resume.pdf?v=20261208",
         viewLabel: "View Resume",
         downloadLabel: "Download Resume"
     },

@@ -3,130 +3,195 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Jeevan Manoj Sai - Software Developer Resume</title>
+    <meta name="description" content="ATS-friendly resume for Jeevan Manoj Sai, a Computer Science undergraduate with full-stack, Java, and machine-learning project experience.">
+    <title>Jeevan Manoj Sai - Resume</title>
     <style>
-        :root { color: #111827; font-family: Arial, Helvetica, sans-serif; }
+        :root {
+            color: #111827;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10pt;
+        }
         * { box-sizing: border-box; }
-        body { margin: 0; background: #e5e7eb; color: #111827; font-size: 10px; line-height: 1.38; }
-        main { width: 8.5in; min-height: 11in; margin: 1rem auto; padding: 0.48in 0.62in; background: #fff; }
-        header { border-bottom: 2px solid #111827; padding-bottom: 0.14in; }
-        h1 { margin: 0; font-size: 24px; letter-spacing: 0.03em; }
-        .headline { margin: 3px 0 8px; font-size: 11.5px; font-weight: 700; }
-        .contact { font-size: 9px; line-height: 1.65; }
-        .contact-line { display: block; }
-        .contact-item { display: inline-block; margin-right: 16px; white-space: nowrap; }
-        .contact-label { color: #374151; font-weight: 700; }
+        body {
+            margin: 0;
+            background: #e5e7eb;
+            color: #111827;
+            line-height: 1.34;
+        }
+        main {
+            width: min(100%, 8.5in);
+            min-height: 11in;
+            margin: 1rem auto;
+            padding: 0.58in 0.68in;
+            background: #fff;
+        }
+        header {
+            padding-bottom: 10px;
+            border-bottom: 2px solid #1d4ed8;
+        }
+        h1 {
+            margin: 0 0 8px;
+            font-size: 22pt;
+            line-height: 1.1;
+            letter-spacing: 0.02em;
+        }
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3px 14px;
+            font-size: 9.5pt;
+        }
+        .contact-item { white-space: normal; }
+        .contact-label { font-weight: 700; }
         a { color: inherit; text-decoration: none; }
-        section { margin-top: 11px; }
-        h2 { margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1px solid #9ca3af; font-size: 11.5px; letter-spacing: 0.1em; }
-        h3 { margin: 5px 0 2px; font-size: 10.5px; }
+        section { margin-top: 13px; }
+        h2 {
+            margin: 0 0 6px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid #9ca3af;
+            font-size: 11pt;
+            letter-spacing: 0.08em;
+        }
+        h3 {
+            margin: 8px 0 2px;
+            font-size: 10.5pt;
+        }
         p { margin: 3px 0; }
         .role { font-weight: 700; }
-        .meta { color: #374151; font-style: italic; }
-        ul { margin: 3px 0 5px 15px; padding: 0; }
-        li { margin: 2px 0; }
-        .skills p { margin: 2px 0; }
-        .skills strong { display: inline-block; width: 75px; }
-        .project { margin-top: 4px; }
+        .meta { color: #374151; }
+        ul { margin: 4px 0 6px 18px; padding: 0; }
+        li { margin: 2px 0; padding-left: 1px; }
+        .skills p { margin: 3px 0; }
+        .skills strong { display: inline-block; min-width: 82px; }
+        .project { margin-top: 7px; }
         .project-title { font-weight: 700; }
-        .links { font-size: 8.5px; color: #1d4ed8; overflow-wrap: anywhere; }
+        .links {
+            color: #1d4ed8;
+            font-size: 9pt;
+            overflow-wrap: anywhere;
+        }
+        @media (max-width: 640px) {
+            body { background: #fff; }
+            main {
+                width: 100%;
+                min-height: 0;
+                margin: 0;
+                padding: 24px 20px;
+            }
+            h1 { font-size: 20pt; }
+            .contact { display: block; }
+            .contact-item { display: block; margin-top: 3px; }
+            .skills strong { min-width: 0; }
+        }
         @media print {
             body { background: #fff; }
-            main { width: auto; min-height: auto; margin: 0; padding: 0; }
+            main {
+                width: auto;
+                min-height: 0;
+                margin: 0;
+                padding: 0;
+            }
+            h2 { break-after: avoid; }
+            article { break-inside: avoid; }
             a { color: inherit; }
         }
-        @page { size: Letter; margin: 0.42in 0.55in; }
+        @page { size: A4; margin: 14mm 15mm; }
     </style>
 </head>
 <body>
 <main>
     <header>
         <h1>JEEVAN MANOJ SAI</h1>
-        <p class="headline">Software Developer | Java | Spring Boot | MERN | Machine Learning</p>
         <div class="contact">
-            <div class="contact-line">
-                <span class="contact-item"><span class="contact-label">Email:</span> <a href="mailto:jeevanmanojsai14@gmail.com">jeevanmanojsai14@gmail.com</a></span>
-                <span class="contact-item"><span class="contact-label">Phone:</span> +91 9110739050</span>
-            </div>
-            <div class="contact-line">
-                <span class="contact-item"><span class="contact-label">GitHub:</span> <a href="https://github.com/jeevanmanojsai">github.com/jeevanmanojsai</a></span>
-                <span class="contact-item"><span class="contact-label">LinkedIn:</span> <a href="https://linkedin.com/in/jeevan-manoj-sai-2a6224338">jeevan-manoj-sai</a></span>
-                <span class="contact-item"><span class="contact-label">Portfolio:</span> <a href="https://jeevanmanojsai.github.io/jeevanmanojsai-portfolio/">jeevanmanojsai.github.io</a></span>
-            </div>
+            <span class="contact-item"><span class="contact-label">Email:</span> <a href="mailto:jeevanmanojsai14@gmail.com">jeevanmanojsai14@gmail.com</a></span>
+            <span class="contact-item"><span class="contact-label">Phone:</span> <a href="tel:+919110739050">+91 9110739050</a></span>
+            <span class="contact-item"><span class="contact-label">Location:</span> Surampalem, Andhra Pradesh, India</span>
+            <span class="contact-item"><span class="contact-label">GitHub:</span> <a href="https://github.com/jeevanmanojsai">github.com/jeevanmanojsai</a></span>
+            <span class="contact-item"><span class="contact-label">LinkedIn:</span> <a href="https://linkedin.com/in/jeevan-manoj-sai-2a6224338">linkedin.com/in/jeevan-manoj-sai-2a6224338</a></span>
+            <span class="contact-item"><span class="contact-label">Portfolio:</span> <a href="https://jeevanmanojsai.github.io/jeevanmanojsai-portfolio/">jeevanmanojsai.github.io/jeevanmanojsai-portfolio</a></span>
         </div>
     </header>
 
     <section>
-        <h2>SUMMARY</h2>
-        <p>Computer Science undergraduate and software developer with hands-on experience building full-stack applications, backend systems, and machine-learning solutions. Experienced with Java, Spring Boot, React, Node.js, Python, SQL, and MongoDB, with internship experience across enterprise workflow systems and practical product development.</p>
+        <h2>PROFESSIONAL SUMMARY</h2>
+        <p>Computer Science undergraduate with hands-on experience developing full-stack web applications, REST APIs, authentication workflows, and machine-learning projects. Built software for subsidy disbursement and hostel operations through separate internship experiences. Skilled in Java, Spring Boot, React, Node.js, Python, SQL, and MongoDB, with a foundation in data structures, object-oriented programming, and database systems.</p>
     </section>
 
     <section class="skills">
         <h2>TECHNICAL SKILLS</h2>
         <p><strong>Languages:</strong> Java, Python, JavaScript, SQL</p>
         <p><strong>Frontend:</strong> React.js, HTML, CSS, Tailwind CSS</p>
-        <p><strong>Backend:</strong> Spring Boot, Node.js, Express.js, REST APIs, JWT, Spring Security</p>
+        <p><strong>Backend:</strong> Spring Boot, Node.js, Express.js, REST APIs, Spring Security, JWT</p>
         <p><strong>Databases:</strong> MySQL, MongoDB</p>
-        <p><strong>AI / ML:</strong> Python, Pandas, NumPy, Scikit-learn, NLP, TF-IDF</p>
+        <p><strong>Machine Learning:</strong> Scikit-learn, Pandas, NumPy, Natural Language Processing (NLP), TF-IDF</p>
         <p><strong>Tools:</strong> Git, GitHub, VS Code, Postman</p>
-        <p><strong>Core:</strong> Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks</p>
+        <p><strong>Core Concepts:</strong> Data Structures and Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks</p>
     </section>
 
     <section>
         <h2>EXPERIENCE</h2>
         <article>
-            <h3>Infosys Springboard - Government Subsidy Disbursement Tracking System</h3>
+            <h3>Government Subsidy Disbursement Tracking System</h3>
             <p class="role">Infosys Springboard Virtual Internship Project</p>
             <ul>
-                <li>Developed a full-stack subsidy platform covering beneficiary application, officer verification, administrative approval, and disbursement tracking.</li>
-                <li>Implemented JWT authentication and role-based access control using Spring Security for beneficiary, officer, and administrator workflows.</li>
-                <li>Integrated a React frontend with Spring Boot REST APIs and MySQL for application and status management.</li>
+                <li>Developed a full-stack workflow for beneficiary applications, officer verification, administrative approval, and disbursement tracking.</li>
+                <li>Implemented JWT authentication and role-based access control with Spring Security for beneficiary, officer, and administrator workflows.</li>
+                <li>Connected a React frontend to Spring Boot REST APIs and MySQL for application processing and status management.</li>
             </ul>
-            <p class="meta">Java | Spring Boot | React | MySQL | Spring Security | JWT</p>
-            <p class="links"><a href="https://github.com/jeevanmanojsai/government-subsidy-disbursement-tracking-system">Source: github.com/jeevanmanojsai/government-subsidy-disbursement-tracking-system</a></p>
+            <p class="meta"><strong>Technologies:</strong> Java, Spring Boot, React, MySQL, Spring Security, JWT</p>
+            <p class="links"><strong>Project:</strong> <a href="https://github.com/jeevanmanojsai/government-subsidy-disbursement-tracking-system">github.com/jeevanmanojsai/government-subsidy-disbursement-tracking-system</a></p>
         </article>
         <article>
             <h3>HostelFix - Smart College Hostel Management and Maintenance System</h3>
             <p class="role">Offline Summer Internship</p>
             <ul>
-                <li>Developed a full-stack hostel management platform for student management, room allocation, maintenance workflows, and administrative operations.</li>
+                <li>Developed a full-stack hostel management platform for student administration, room allocation, maintenance workflows, and operations.</li>
                 <li>Implemented role-based workflows for students, wardens, maintenance staff, and administrators.</li>
-                <li>Built dynamic room and bed allocation, complaint ticketing, occupancy dashboards, announcements, and CSV reporting.</li>
+                <li>Built room and bed allocation, complaint ticketing, occupancy dashboards, announcements, and CSV reporting.</li>
             </ul>
-            <p class="meta">React | Tailwind CSS | Node.js | Express.js | MongoDB | JWT</p>
-            <p class="links"><a href="https://github.com/jeevanmanojsai/HostelFix-project">Source: github.com/jeevanmanojsai/HostelFix-project</a></p>
+            <p class="meta"><strong>Technologies:</strong> React, Tailwind CSS, Node.js, Express.js, MongoDB, JWT</p>
+            <p class="links"><strong>Project:</strong> <a href="https://github.com/jeevanmanojsai/HostelFix-project">github.com/jeevanmanojsai/HostelFix-project</a></p>
         </article>
     </section>
 
     <section>
-        <h2>FEATURED PROJECTS</h2>
-        <article class="project"><span class="project-title">TraceVix - AI-Powered Codebase Intelligence and Impact Analysis</span> | Hackathon Project
-            <ul><li>Developed a developer-focused system for codebase understanding, dependency analysis, and impact-analysis workflows.</li><li>Built an interactive interface focused on developer productivity and software architecture exploration.</li></ul>
-            <p class="meta">AI | Codebase Analysis | Dependency Analysis | Impact Analysis</p>
-            <p class="links"><a href="https://tracevix-ai-powered-codebase-unde.vercel.app/">Live demo: tracevix-ai-powered-codebase-unde.vercel.app</a></p>
+        <h2>PROJECTS</h2>
+        <article class="project">
+            <p><span class="project-title">TraceVix - AI-Powered Codebase Intelligence and Impact Analysis</span> | Hackathon Project</p>
+            <ul>
+                <li>Developed a developer tool for codebase understanding, dependency analysis, and change-impact exploration.</li>
+                <li>Designed an interactive interface to help developers inspect software architecture and affected components.</li>
+            </ul>
+            <p class="meta"><strong>Technologies:</strong> AI, codebase analysis, dependency analysis, impact analysis</p>
+            <p class="links"><strong>Live demo:</strong> <a href="https://tracevix-ai-powered-codebase-unde.vercel.app/">tracevix-ai-powered-codebase-unde.vercel.app</a></p>
         </article>
-        <article class="project"><span class="project-title">Smart Agriculture Prediction System</span>
-            <ul><li>Built a machine-learning application that analyzes agricultural parameters to provide data-driven crop recommendations.</li></ul>
-            <p class="meta">Python | Jupyter Notebook | Machine Learning</p>
-            <p class="links"><a href="https://github.com/jeevanmanojsai/Smart-Agriculture-Prediction-System-ML">Source: github.com/jeevanmanojsai/Smart-Agriculture-Prediction-System-ML</a></p>
+        <article class="project">
+            <p><span class="project-title">Smart Agriculture Prediction System</span></p>
+            <ul><li>Built a machine-learning application that analyzes agricultural input parameters and provides data-driven crop recommendations.</li></ul>
+            <p class="meta"><strong>Technologies:</strong> Python, Jupyter Notebook, machine learning</p>
+            <p class="links"><strong>Source:</strong> <a href="https://github.com/jeevanmanojsai/Smart-Agriculture-Prediction-System-ML">github.com/jeevanmanojsai/Smart-Agriculture-Prediction-System-ML</a></p>
         </article>
-        <article class="project"><span class="project-title">Patient Condition Classification and Drug Review NLP</span>
-            <ul><li>Created an NLP and machine-learning system for patient drug-review analysis through condition classification, sentiment analysis, rating estimation, and side-effect insights.</li></ul>
-            <p class="meta">Python | NLP | Scikit-learn | NLTK | TF-IDF</p>
-            <p class="links"><a href="https://github.com/jeevanmanojsai/-classification-of-patient-condition-using-drug-review-NLP">Source: github.com/jeevanmanojsai/-classification-of-patient-condition-using-drug-review-NLP</a></p>
+        <article class="project">
+            <p><span class="project-title">Patient Condition Classification and Drug Review NLP</span></p>
+            <ul><li>Built an NLP and machine-learning project for drug-review condition classification, sentiment analysis, rating estimation, and side-effect insights.</li></ul>
+            <p class="meta"><strong>Technologies:</strong> Python, NLP, Scikit-learn, NLTK, TF-IDF</p>
+            <p class="links"><strong>Source:</strong> <a href="https://github.com/jeevanmanojsai/-classification-of-patient-condition-using-drug-review-NLP">github.com/jeevanmanojsai/-classification-of-patient-condition-using-drug-review-NLP</a></p>
         </article>
     </section>
 
     <section>
         <h2>EDUCATION</h2>
-        <p><strong>B.Tech - Computer Science and Engineering</strong> | Aditya University | 2024 - Present</p>
-        <p><strong>Class XII</strong> | Narayana Junior College | 91.1% | MPC, TS BIE</p>
+        <p><strong>B.Tech, Computer Science and Engineering</strong> | Aditya University | 2024 - Present</p>
+        <p><strong>Class XII, MPC</strong> | Narayana Junior College | 91.1% | Telangana State Board of Intermediate Education</p>
     </section>
 
     <section>
-        <h2>CERTIFICATIONS / ACHIEVEMENTS</h2>
-        <p>Microsoft Excel and Microsoft Power BI - Resume-listed certifications</p>
-        <p>Participated in Composite Event at IIT Kharagpur and represented Andhra Pradesh in State Junior Inter-District Athletics Championship.</p>
+        <h2>CERTIFICATIONS AND ACHIEVEMENTS</h2>
+        <ul>
+            <li>Certifications: Microsoft Excel and Microsoft Power BI.</li>
+            <li>Participated in the Composite Event at IIT Kharagpur.</li>
+            <li>Represented Andhra Pradesh in the State Junior Inter-District Athletics Championship.</li>
+        </ul>
     </section>
 </main>
 </body>
